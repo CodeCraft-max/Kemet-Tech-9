@@ -1,8 +1,10 @@
-import { defineConfig } from 'vite'
-import react from '@vitejs/plugin-react'
+import { defineConfig } from "vite";
+import react from "@vitejs/plugin-react";
 
+// IMPORTANT: this must match your GitHub repository name
 export default defineConfig({
   plugins: [react()],
-   base: "/Kemet-Tech-9/",
 
-})
+  // This is REQUIRED for GitHub Pages
+  base: "/Kemet-Tech-9/",
+});
